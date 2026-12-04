@@ -28,8 +28,8 @@
       regexp: '127.0.0.1'
       replace: '0.0.0.0'
 
-  #- name: restart mongod
-   # service:
-    #  name: mongod
-     # state: restarted
+  - name: restart mongod
+    service:
+      name: mongod
+      state: restarted
     
