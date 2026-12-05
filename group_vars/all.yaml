@@ -1,1 +1,4 @@
 mysql_root_password: RoboShop@1
+
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
