@@ -56,6 +56,7 @@
     template:
       src: catalogue.service.j2
       dest: /etc/systemd/system/catalogue.service
+      remote_src: yes
 
   - name: copy mongo repo
     copy:
