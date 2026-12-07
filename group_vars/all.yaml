@@ -3,3 +3,4 @@ mysql_root_password: RoboShop@1
 rabbitmq_user: roboshop
 rabbitmq_password: roboshop123
 mongodb_host: mongodb.salauddinworks.online
+redis_host: redis.salauddinworks.online
