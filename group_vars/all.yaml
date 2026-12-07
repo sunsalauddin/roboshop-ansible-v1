@@ -4,3 +4,6 @@ rabbitmq_user: roboshop
 rabbitmq_password: roboshop123
 mongodb_host: mongodb.salauddinworks.online
 redis_host: redis.salauddinworks.online
+catalogue_host: catalogue.salauddinworks.online
+cart_host: cart.salauddinworks.online
+user_host: user.salauddinworks.online
