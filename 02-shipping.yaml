@@ -1,0 +1,15 @@
+- name: configure shipping server
+  hosts: shipping
+  become: yes
+  tasks:
+  - name: enable maven 3.9
+    command: dnf module enable maven:3.9 -y
+
+  - name: install maven and java25
+    dnf:
+      name:
+      - maven
+      - java-25-openjdk-devel
+      - maven-openjdk25 # installing this so that we no need to set JAVA_HOME again
+      - mysql
+      state: present
