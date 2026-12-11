@@ -1,5 +1,4 @@
 mysql_root_password: RoboShop@1
-
 rabbitmq_user: roboshop
 rabbitmq_password: roboshop123
 mongodb_host: mongodb.salauddinworks.online
@@ -7,3 +6,10 @@ redis_host: redis.salauddinworks.online
 catalogue_host: catalogue.salauddinworks.online
 cart_host: cart.salauddinworks.online
 user_host: user.salauddinworks.online
+shipping_host: shipping.salauddinworks.online
+payment_host: payment.salauddinworks.online
+mysql_root_password: RoboShop@1
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
