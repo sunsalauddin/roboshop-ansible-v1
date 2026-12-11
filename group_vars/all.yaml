@@ -1,11 +1,13 @@
-mysql_root_password: RoboShop@1
-rabbitmq_user: roboshop
-rabbitmq_password: roboshop123
+
+ansible_user: ec2-user
+ansible_password: DevOps321
 mongodb_host: mongodb.salauddinworks.online
 redis_host: redis.salauddinworks.online
+mysql_host: mysql.salauddinworks.online
+rabbitmq_host: rabbitmq.salauddinworks.online
 catalogue_host: catalogue.salauddinworks.online
-cart_host: cart.salauddinworks.online
 user_host: user.salauddinworks.online
+cart_host: cart.salauddinworks.online
 shipping_host: shipping.salauddinworks.online
 payment_host: payment.salauddinworks.online
 mysql_root_password: RoboShop@1
