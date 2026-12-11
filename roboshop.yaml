@@ -47,11 +47,11 @@
     loop: "{{ ec2_output.results }}"
     when: action == "create"
 
-  - name: create R53 record
+  - name: create R53 record for frontend
     amazon.aws.route53:
       state: present
       zone: "{{ domain_name }}"
-      record: "{{ domain_name }}" # mongodb.daws92s.store
+      record: "{{ domain_name }}" # frontend record
       type: A
       ttl: 1
       value: "{{ item.instances[0].public_ip_address }}"
@@ -59,10 +59,10 @@
     loop: "{{ ec2_output.results }}"
     when: action == "create" and item.item == "frontend"
   
-  - name: delete R53 records
+  - name: delete R53 records for frontend
     amazon.aws.route53:
       state: absent
-      zone: "{{ domain_name }}"
+      zone: "{{ domain_name }}" # frontend record
       record: "{{ domain_name }}"
       ttl: 1
       type: A
